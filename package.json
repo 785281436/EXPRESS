@@ -1,0 +1,17 @@
+{
+  "name": "express-multi-pages",
+  "version": "1.0.0",
+  "description": "Application web avec pages Accueil, Services et Contact (disponible en heures de travail)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  }
+}

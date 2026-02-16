@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+  <main class="container">
+    <h1>Nous contacter</h1>
+    <section class="contact-info">
+      <p><strong>Adresse :</strong> 123 rue de la République, 75001 Paris</p>
+      <p><strong>Téléphone :</strong> 01 23 45 67 89</p>
+      <p><strong>Email :</strong> contact@monentreprise.fr</p>
+      <p><strong>Horaires :</strong> Lundi au vendredi, 9h – 17h</p>
+    </section>
+    <section class="contact-note">
+      <p>N'hésitez pas à nous joindre pendant nos heures d'ouverture. Nous vous répondrons dans les meilleurs délais.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>&copy; <%= new Date().getFullYear() %> Mon Entreprise. Ouvert du lundi au vendredi, 9h–17h.</p>
+  </footer>
+</body>
+</html>

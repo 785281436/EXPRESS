@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+  <main class="container">
+    <h1>Nos services</h1>
+    <div class="cards">
+      <article class="card">
+        <h2>Conseil</h2>
+        <p>Notre équipe vous apporte un accompagnement personnalisé pour atteindre vos objectifs.</p>
+      </article>
+      <article class="card">
+        <h2>Développement</h2>
+        <p>Nous réalisons des solutions sur mesure adaptées à vos besoins techniques.</p>
+      </article>
+      <article class="card">
+        <h2>Formation</h2>
+        <p>Des formations professionnelles pour monter en compétences en toute sérénité.</p>
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>&copy; <%= new Date().getFullYear() %> Mon Entreprise. Ouvert du lundi au vendredi, 9h–17h.</p>
+  </footer>
+</body>
+</html>
